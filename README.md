@@ -16,6 +16,23 @@ Built with **Python, Streamlit, Google Gemini, and Groq**, the application conve
 
 Users can switch between AI providers, customize their generation requirements, preview results, and download them as Markdown files.
 
+## 🌐 Live Application
+
+Try the deployed **AI-Powered YouTube Content Generator** directly in your browser — no local installation required.
+
+🚀 **[Launch YouTube Content Generator](https://contentgenerator-w6zcyowhkkcx8bo3pj686m.streamlit.app/)**
+
+### What You Can Try
+
+- Generate complete YouTube content packages.
+- Create engaging video titles and thumbnail concepts.
+- Generate structured video scripts with hooks and CTAs.
+- Create YouTube Shorts and Reels scripts.
+- Generate SEO descriptions, tags, and hashtags.
+- Switch between Google Gemini and Groq AI providers.
+
+**Note:** You may need to provide your own API key through the application's sidebar to generate content.
+
 ## ✨ Key Features
 
 - **Dual AI provider:** Switch between Google Gemini and Groq.
